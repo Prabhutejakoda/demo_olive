@@ -1,0 +1,168 @@
+<section
+  id="hero"
+  class="relative flex flex-col items-center justify-start px-6 pt-16 pb-0 overflow-hidden bg-cream"
+  aria-labelledby="hero-heading"
+>
+
+  <!-- ════════════════════════════════════════════
+       TRUST BADGE
+       3 overlapping circular avatars +
+       "Trusted by thousands of healthy families"
+       (centered, appears directly under navbar)
+       ════════════════════════════════════════════ -->
+  <div
+    class="flex items-center gap-1.5 mb-8"
+    role="complementary"
+    aria-label="Social proof"
+  >
+    <!-- Avatar stack — 3 faces, slightly overlapping, each with white ring -->
+    <div class="flex items-center -space-x-3 shadow-sm" aria-hidden="true">
+      <img
+        src="https://i.pravatar.cc/40?img=47"
+        alt=""
+        width="32" height="32"
+        loading="lazy"
+        class="w-8 h-8 rounded-full object-cover ring-2 ring-cream"
+      />
+      <img
+        src="https://i.pravatar.cc/40?img=32"
+        alt=""
+        width="32" height="32"
+        loading="lazy"
+        class="w-8 h-8 rounded-full object-cover ring-2 ring-cream"
+      />
+      <img
+        src="https://i.pravatar.cc/40?img=15"
+        alt=""
+        width="32" height="32"
+        loading="lazy"
+        class="w-8 h-8 rounded-full object-cover ring-2 ring-cream"
+      />
+      <!-- "+N" overflow chip — matches screenshot "..." style -->
+      <div
+        class="w-8 h-8 rounded-full flex items-center justify-center -ml-1 z-10"
+        aria-hidden="true"
+      >
+        <span class="text-[11px] font-medium text-olive-900/60">+5k</span>
+      </div>
+    </div>
+
+    <!-- Trust text — small, muted, no bold -->
+    <p class="text-sm text-olive-900/65 font-normal">
+      Trusted by thousands of healthy families
+    </p>
+  </div>
+
+
+  <!-- ════════════════════════════════════════════
+       HEADLINE
+       Large, black/near-black, very heavy weight,
+       centered, two lines as seen in screenshot.
+       ════════════════════════════════════════════ -->
+  <h1
+    id="hero-heading"
+    class="text-[3.5rem] sm:text-[4.25rem] lg:text-[5.5rem]
+           font-black tracking-tighter leading-[0.9]
+           text-olive-950 text-center max-w-3xl"
+  >
+    The Safest Way to<br />
+    Shop for Groceries
+  </h1>
+
+
+  <!-- ════════════════════════════════════════════
+       SUBHEADING
+       Three lines, muted gray-green, center-aligned,
+       moderate weight (~400–450), smaller font
+       ════════════════════════════════════════════ -->
+  <p
+    class="mt-5 text-base sm:text-[1.05rem] text-center text-olive-700
+           font-normal leading-relaxed max-w-md"
+  >
+    Use the Olive Food Scanner App to Instantly Eliminate<br class="hidden sm:block" />
+    Harmful Ingredients from Your Family's Diet and Get<br class="hidden sm:block" />
+    Expert-Backed Food Insights
+  </p>
+
+
+  <!-- ════════════════════════════════════════════
+       CTA ROW
+       Left: dark pill button with apple/download icon
+       Right: plain text link with → arrow
+       Both inline on one row, centered
+       ════════════════════════════════════════════ -->
+  <div
+    class="mt-12 flex flex-wrap items-center justify-center gap-8"
+    role="group"
+    aria-label="Primary actions"
+  >
+
+    <!-- Primary CTA — dark rounded-full pill, matches screenshot exactly -->
+    <a
+      href="#download-ios"
+      id="cta-download-ios"
+      class="inline-flex items-center gap-2.5
+             px-8 py-4 rounded-full
+             bg-olive-900 text-white
+             text-sm font-bold tracking-tight
+             hover:bg-olive-800 active:scale-[0.97]
+             transition-all duration-200"
+      aria-label="Download Olive for iOS"
+    >
+      <!-- Apple logo glyph — small, matches screenshot -->
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        fill="currentColor"
+        width="15" height="15"
+        aria-hidden="true"
+        focusable="false"
+      >
+        <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+      </svg>
+      Download for iOS
+    </a>
+
+    <!-- Secondary CTA — plain text + arrow, no border/bg -->
+    <a
+      href="#community"
+      id="cta-community"
+      class="inline-flex items-center gap-1.5
+             text-sm font-semibold text-olive-900
+             hover:text-olive-700 hover:opacity-80
+             transition-all duration-200
+             group"
+      aria-label="Join the Olive Community"
+    >
+      Join the Olive Community
+      <!-- Arrow → matching screenshot style -->
+      <svg
+        width="16" height="16"
+        viewBox="0 0 16 16"
+        fill="none"
+        aria-hidden="true"
+        class="group-hover:translate-x-0.5 transition-transform duration-200"
+      >
+        <path
+          d="M3 8H13M9.5 4.5L13 8L9.5 11.5"
+          stroke="currentColor"
+          stroke-width="1.7"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </a>
+
+  </div>
+
+
+  <!-- ════════════════════════════════════════════
+       PHONE MOCKUP AREA
+       app-mockup component sits below the hero copy,
+       partially cropped at the bottom (as in screenshot)
+       ════════════════════════════════════════════ -->
+  <!-- NOTE: <app-app-mockup> is rendered in app.html below this section.
+       The light-green background continues into the mockup section
+       which is why the two sections share the same bg color token. -->
+
+</section>

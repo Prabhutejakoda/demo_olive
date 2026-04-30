@@ -1,0 +1,173 @@
+<header class="navbar" role="banner">
+  <nav
+    class="max-w-7xl mx-auto px-6 lg:px-10 h-16 flex items-center justify-between gap-6"
+    aria-label="Main navigation"
+  >
+
+    <!-- ── Brand / Logo ── -->
+    <!-- Logo is a green olive emoji icon + wordmark "Olive" in dark olive -->
+    <div class="flex-shrink-0">
+      <a
+        href="/"
+        aria-label="Olive – Home"
+        class="flex items-center gap-1.5 group"
+      >
+        <!-- Olive icon: custom SVG matching reference -->
+        <svg
+          class="w-[28px] h-[32px] text-[#9ACD32]"
+          viewBox="0 0 40 46"
+          fill="currentColor"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <!-- Leaf -->
+          <path d="M20 5 C26 0, 36 2, 36 2 C36 2, 32 10, 24 10 C18 10, 20 5, 20 5 Z" fill="#556B2F"/>
+          <!-- Olive Body -->
+          <ellipse cx="20" cy="28" rx="16" ry="18" fill="currentColor"/>
+          <!-- Face -->
+          <circle cx="14" cy="25" r="2" fill="#1a2e0e"/>
+          <circle cx="26" cy="25" r="2" fill="#1a2e0e"/>
+          <path d="M17 30 Q20 33 23 30" stroke="#1a2e0e" stroke-width="2" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span
+          class="text-[1.55rem] font-black tracking-tighter text-olive-950 group-hover:text-olive-700 transition-colors duration-200 -ml-[0.15rem]"
+        >live</span>
+      </a>
+    </div>
+
+    <!-- ── Primary Nav Links (desktop only) ── -->
+    <ul
+      class="hidden lg:flex items-center gap-0"
+      role="list"
+    >
+      <!-- "Solutions" has a dropdown indicator -->
+      <li>
+        <a
+          href="#solutions"
+          class="group inline-flex items-center gap-0.5 px-2.5 py-2 text-sm font-medium text-olive-900 hover:text-olive-900 transition-colors duration-150"
+          aria-haspopup="true"
+          aria-expanded="false"
+        >
+          Solutions
+          <!-- Chevron down -->
+          <svg class="transition-transform duration-200 group-hover:rotate-180 opacity-70" width="10" height="10" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </li>
+      <li>
+        <a
+          href="#features"
+          class="inline-flex items-center px-2.5 py-2 text-sm font-medium text-olive-900 hover:text-olive-900 transition-colors duration-150"
+        >
+          Features
+        </a>
+      </li>
+      <li>
+        <a
+          href="#pricing"
+          class="inline-flex items-center px-2.5 py-2 text-sm font-medium text-olive-900 hover:text-olive-900 transition-colors duration-150"
+        >
+          Pricing
+        </a>
+      </li>
+      <!-- "Blog" has a dropdown indicator -->
+      <li>
+        <a
+          href="#blog"
+          class="group inline-flex items-center gap-0.5 px-2.5 py-2 text-sm font-medium text-olive-900 hover:text-olive-900 transition-colors duration-150"
+          aria-haspopup="true"
+          aria-expanded="false"
+        >
+          Blog
+          <svg class="transition-transform duration-200 group-hover:rotate-180 opacity-70" width="10" height="10" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </li>
+      <li>
+        <a
+          href="#restaurants"
+          class="inline-flex items-center px-2.5 py-2 text-sm font-medium text-olive-900 hover:text-olive-900 transition-colors duration-150"
+        >
+          Restaurants
+        </a>
+      </li>
+      <!-- "Food" has a dropdown indicator -->
+      <li>
+        <a
+          href="#food"
+          class="group inline-flex items-center gap-0.5 px-2.5 py-2 text-sm font-medium text-olive-900 hover:text-olive-900 transition-colors duration-150"
+          aria-haspopup="true"
+          aria-expanded="false"
+        >
+          Food
+          <svg class="transition-transform duration-200 group-hover:rotate-180 opacity-70" width="10" height="10" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </li>
+    </ul>
+
+    <!-- ── Right: Sign in + Get Olive CTA ── -->
+    <div class="flex items-center gap-3 flex-shrink-0">
+      <a
+        href="#signin"
+        class="hidden sm:inline-block text-sm font-medium text-olive-900 hover:text-olive-900 transition-colors duration-150"
+        aria-label="Sign in to your account"
+      >
+        Sign in
+      </a>
+
+      <!-- Dark rounded-full pill with arrow — exactly matches screenshot -->
+      <a
+        href="#get-olive"
+        class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full
+               bg-olive-900 text-white text-sm font-semibold
+               hover:bg-olive-800 active:scale-95 transition-all duration-200"
+        aria-label="Get started with Olive"
+      >
+        Get Olive
+        <!-- Arrow → -->
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+          <path d="M2.5 7H11.5M8 3.5L11.5 7L8 10.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+
+    <!-- ── Mobile hamburger (small screens) ── -->
+    <button
+      class="lg:hidden flex flex-col gap-[5px] p-2 -mr-2 rounded-lg hover:bg-olive-900/6 transition-colors"
+      type="button"
+      (click)="toggleMenu()"
+      aria-label="Open navigation menu"
+      [attr.aria-expanded]="isMobileMenuOpen()"
+      aria-controls="mobile-menu"
+      id="mobile-menu-btn"
+    >
+      <span class="block w-5 h-[1.5px] bg-olive-900 rounded-full" aria-hidden="true"></span>
+      <span class="block w-5 h-[1.5px] bg-olive-900 rounded-full" aria-hidden="true"></span>
+      <span class="block w-3.5 h-[1.5px] bg-olive-900 rounded-full" aria-hidden="true"></span>
+    </button>
+
+  </nav>
+
+  <!-- ── Mobile Menu Drawer ── -->
+  @if (isMobileMenuOpen()) {
+    <div id="mobile-menu" class="lg:hidden absolute top-16 left-0 w-full bg-cream border-t border-olive-900/10 shadow-lg z-50">
+      <ul class="flex flex-col px-6 py-4 gap-4 text-olive-900 font-medium">
+        <li><a href="#solutions" class="block w-full" (click)="isMobileMenuOpen.set(false)">Solutions</a></li>
+        <li><a href="#features" class="block w-full" (click)="isMobileMenuOpen.set(false)">Features</a></li>
+        <li><a href="#pricing" class="block w-full" (click)="isMobileMenuOpen.set(false)">Pricing</a></li>
+        <li><a href="#blog" class="block w-full" (click)="isMobileMenuOpen.set(false)">Blog</a></li>
+        <li><a href="#restaurants" class="block w-full" (click)="isMobileMenuOpen.set(false)">Restaurants</a></li>
+        <li><a href="#food" class="block w-full" (click)="isMobileMenuOpen.set(false)">Food</a></li>
+        <li class="pt-2 mt-2 border-t border-olive-900/10">
+          <a href="#signin" class="block w-full" (click)="isMobileMenuOpen.set(false)">Sign in</a>
+        </li>
+      </ul>
+    </div>
+  }
+</header>
+
+<!-- Fixed-header spacer -->
+<div class="h-16" aria-hidden="true"></div>

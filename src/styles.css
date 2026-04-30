@@ -1,0 +1,71 @@
+@import 'tailwindcss';
+
+/* ─────────────────────────────────────────────────────────────
+   Tailwind v4 Theme Tokens
+   ───────────────────────────────────────────────────────────── */
+@theme {
+  /* Olive Green Palette (Exact Matches) */
+  --color-olive-950: #0e1a08;
+  --color-olive-900: #1a2e0e;
+  --color-olive-800: #2c4a1a;
+  --color-olive-700: #3a6020;
+  --color-olive-600: #4a5e40;
+  --color-olive-500: #5a8c3c;
+  --color-olive-200: #d4e4c8;
+  --color-olive-100: #deeede;
+  --color-olive-50:  #f0f7f0;
+
+  /* Cream/Off-white */
+  --color-cream:      #fcfcfc;
+  --color-cream-dark: #f5f5f5;
+  --color-cream-card: #ffffff;
+
+  /* Status & Gray Scale */
+  --color-danger: #ef4444;
+  --color-gray-900: #111827;
+  --color-gray-500: #6b7280;
+  --color-gray-400: #9ca3af;
+  --color-gray-100: #f3f4f6;
+
+  /* Mockup background tokens */
+  --color-mockup-bg-left: #f8f4ef;
+  --color-mockup-bg-right: #f0f5f0;
+  --color-mockup-card: #f9f4eb;
+
+  /* Typography */
+  --font-sans: 'Satoshi', system-ui, -apple-system, sans-serif;
+
+  /* Border radius */
+  --radius-phone: 2.75rem;
+  --radius-card:  1.25rem;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   Global Base Reset
+   ───────────────────────────────────────────────────────────── */
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-olive-800);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--color-olive-200);
+    color: var(--color-olive-900);
+  }
+}
